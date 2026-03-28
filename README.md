@@ -1,0 +1,3 @@
+# Flappy Bird GAME
+
+This project implements a reinforcement learning agent to play the Flappy Bird game using Deep Q-Networks (DQN). The goal of the agent is to learn how to navigate the bird through obstacles (pipes) by maximizing the cumulative reward over time. The environment provides continuous state observations, and the agent learns optimal actions (flap or no flap) through interaction and experience replay.
